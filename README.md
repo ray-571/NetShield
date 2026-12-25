@@ -37,14 +37,40 @@ Random Forest is used as the primary model for network traffic classification.
 
 ## Getting Started
 
-1. Clone the repository using `git clone https://github.com/YOUR_USERNAME/NetShield.git`
-2. Navigate to the project directory using `cd NetShield`.
-3. Create a virtual environment using `python -m venv .venv`.
-4. Activate it using `.venv\Scripts\activate`.
-5. Install dependencies using `pip install -r requirements.txt`.
-6. Place the required UNSW-NB15 training and testing CSV files inside the `data/` directory.
-7. Start the application using `streamlit run app.py`.
+### 1. Clone the Repository
 
+```bash
+git clone https://github.com/YOUR_USERNAME/NetShield.git
+cd NetShield
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### 3. Activate the Virtual Environment
+
+```bash
+.venv\Scripts\activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Add the Dataset
+
+Place the required UNSW-NB15 training and testing CSV files inside the `data/` directory.
+
+### 6. Start the Application
+
+```bash
+streamlit run app.py
+```
 ## Dataset
 
 This project uses the UNSW-NB15 dataset for model training and evaluation. It contains network traffic records with features describing network connections and traffic behaviour.
