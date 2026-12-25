@@ -1,0 +1,44 @@
+{
+    "model": "Random Forest",
+    "dataset": "UNSW-NB15 official test partition",
+    "test_records": 82332,
+    "threshold": 0.5,
+    "accuracy": 0.9023587426517029,
+    "roc_auc": 0.9843729729133529,
+    "pr_auc": 0.9883432825652534,
+    "balanced_accuracy": 0.8944149434442825,
+    "macro_f1": 0.8994876410853033,
+    "normal_recall": 0.8159189189189189,
+    "attack_recall": 0.9729109679696462,
+    "true_negatives": 30189,
+    "false_positives": 6811,
+    "false_negatives": 1228,
+    "true_positives": 44104,
+    "classification_report": {
+        "Normal": {
+            "precision": 0.9609128815609383,
+            "recall": 0.8159189189189189,
+            "f1-score": 0.8824999634593741,
+            "support": 37000.0
+        },
+        "Attack": {
+            "precision": 0.8662280271039968,
+            "recall": 0.9729109679696462,
+            "f1-score": 0.9164753187112326,
+            "support": 45332.0
+        },
+        "accuracy": 0.9023587426517029,
+        "macro avg": {
+            "precision": 0.9135704543324676,
+            "recall": 0.8944149434442825,
+            "f1-score": 0.8994876410853033,
+            "support": 82332.0
+        },
+        "weighted avg": {
+            "precision": 0.9087793997769167,
+            "recall": 0.9023587426517029,
+            "f1-score": 0.9012067943911778,
+            "support": 82332.0
+        }
+    }
+}
